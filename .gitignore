@@ -1,0 +1,11 @@
+# Ignore all files by default
+.impeccable/*
+node_modules/*
+package-lock.json
+package.json
+rea.cmd
+rea.ps1
+README.md
+
+# Exclude the zeb-co directory from ignore
+!zeb-co/*

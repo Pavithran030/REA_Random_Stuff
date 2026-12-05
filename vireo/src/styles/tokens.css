@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Dark Surfaces & Accents */
+  --bg-deep: #08080e;
+  --bg-surface: #0f0f1a;
+  --bg-elevated: #161624;
+  --bg-card: #1a1a2e;
+  --accent-amber: #c97a3a;
+  --accent-glow: #7b4fcf;
+  --accent-blue: #3a7ec9;
+  --accent-green: #2ec99a;
+  --text-primary: #f0ebe1;
+  --text-secondary: #9090a8;
+  --text-muted: #50505a;
+  --border: #ffffff12;
+  --border-hover: #ffffff26;
+
+  /* Brand Palette */
+  --brand-lime: #cef79f;
+  --brand-lime-deep: #9fd16a;
+  --brand-beige: #e7e8e1;
+  --brand-charcoal: #222f30;
+  --brand-ink: #191919;
+  --brand-line: #cdcfc8;
+  --brand-tint: #6f8586;
+  --brand-tint-deep: #4e6364;
+  --brand-card: #fff;
+  --brand-card-soft: #f2f3ee;
+  --brand-text-muted: #19191999;
+  --brand-border: #1919191f;
+  --brand-dark-surface: #2a383a;
+  --brand-dark-text: #e7e8e1;
+  --brand-dark-muted: #e7e8e1a6;
+  --brand-dark-border: #e7e8e11f;
+  --brand-logo-lime: #d1ff79;
+  --brand-logo-slate: #717d7a;
+  --brand-logo-dark: #3b4240;
+  --brand-logo-shade: #3d473c;
+
+  /* Radii & Layout */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --section-pad: clamp(80px, 12vw, 160px);
+  --container-max: 1320px;
+
+  /* Motion & Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-mid: 0.3s ease;
+  --transition-slow: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Typography & Font Mappings */
+  --font-sans: 'DM Sans Variable', var(--font-inter, system-ui, sans-serif);
+  --font-serif: var(--font-manrope, system-ui, sans-serif);
+  --font-mono: var(--font-jetbrains-mono);
+}
